@@ -1,5 +1,7 @@
 Informativa sulla Privacy – Calcolo valore resistenza
+
 Ultimo aggiornamento: 27 dicembre 2026
+
 La presente Informativa sulla Privacy descrive come Davide ("Sviluppatore") gestisce le informazioni relative all'applicazione Android Calcolo valore resistenza ("App").
 
 1. Raccolta e utilizzo dei dati
