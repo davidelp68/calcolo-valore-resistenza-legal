@@ -1,0 +1,1 @@
+# calcolo-valore-resistenza-legal
